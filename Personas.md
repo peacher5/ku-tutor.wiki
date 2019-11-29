@@ -1,4 +1,4 @@
-##  Personas
+## 2 Personas
 
 <img src="https://i.ibb.co/HFgNwsR/suda.png" width="300">
 
