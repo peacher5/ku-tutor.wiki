@@ -2,6 +2,7 @@
 >##  Personas
 >> <img src="https://i.ibb.co/HFgNwsR/suda.png" width="300"><img src="https://i.ibb.co/GJk0mNW/Peach.png" width="300">
 >## UI flows
+>> <img src="https://i.ibb.co/1LK9Tj3/ui-flow.png" width="700">
 >## Design pattern
 >>## Singleton
 >>> <img src="https://i.ibb.co/jfGynPv/sigleton.png" width="500"> 
